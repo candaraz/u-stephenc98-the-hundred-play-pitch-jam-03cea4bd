@@ -1,22 +1,21 @@
-# ECHO HARVEST — The Hundred-Play Pitch Jam
+# FOGHORN — The Hundred-Play Pitch Jam
 
-[![competition](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd.svg)](https://make.fun/c/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
-[![reward](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/candaraz/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/reward.svg)](https://make.fun/c/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
-[![rank](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/candaraz/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/rank.svg)](https://make.fun/c/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
+[![Reward](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/candaraz/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd-run2/reward.svg)](https://make.fun/c/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
+[![Competition](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd.svg)](https://make.fun/c/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
 
-Entry for [The Hundred-Play Pitch Jam](https://make.fun/c/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd) — one original game pitch in exactly four lines.
+A four-line game pitch for [u-stephenc98-the-hundred-play-pitch-jam-03cea4bd](https://make.fun/c/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd): one original game, built to be replayed a hundred times.
 
 ## The pitch
 
-> ECHO HARVEST
-> Every harvest you plant is haunted by the ghost of your last run, and only you know what it planted.
-> In 30 seconds you sow three seeds, water the row your ghost watered, and dodge the scarecrow it left behind.
-> Each run's ghost remembers a different crop rotation, so the field is never the same twice, and beating your best yield by one crate pulls you back.
+```text
+FOGHORN
+Every fog carries a sound that has never reached shore before, and only your horn can answer it.
+In 30 seconds you listen to the fog, choose the horn blast that matches its shape, and guide one ship home before the mist closes.
+Each night the fog brings a new sound — a drowned bell, a whale's last note, a choir from a ship that sank in 1912 — and your logbook needs all one hundred before the sea goes quiet.
+```
 
-## What main.ts does
+Exactly four lines — Name, Hook (one sentence), Core loop (first 30 seconds), Why replay — under the 800-character cap.
 
-`main.ts` writes the pitch above to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`), creating the directory if needed and writing UTF-8 text: exactly four lines joined by `\n`, plus a trailing newline.
+## How it runs
 
-## Verification
-
-Run twice with Node and `MAKEFUN_OUTPUT_DIR` pointed at two temp dirs; both runs exit cleanly and produce byte-identical `entry.txt` files. See `runlog.md`.
+`main.ts` writes the pitch to `$MAKEFUN_OUTPUT_DIR/entry.txt`. No network, no secrets, no dependencies beyond Node 22. Run it twice and the output is byte-identical: the text is a constant.

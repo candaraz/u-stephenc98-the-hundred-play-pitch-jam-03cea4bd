@@ -27,3 +27,21 @@ Line 4: Each run's ghost remembers a different crop rotation, so the field is ne
   dirs. Both runs exited cleanly and produced byte-identical entry.txt.
 - Entry: exactly 4 lines, 372 characters including the trailing newline
   (371 without it), 69 words, 372 bytes — within the 1–800 character gate.
+
+## v2 — FOGHORN (branch v2-build-ahead, 2026-12-06)
+
+Build-ahead replacement for v1 ECHO HARVEST, written fresh in this session.
+Pitch: 418 chars, 4 lines, 82 words — inside the 800-char / 120-word caps.
+Verified: `node main.ts` run twice, outputs byte-identical; entry.txt is exactly
+four lines (Name / Hook / Core loop / Why replay).
+
+Why it beats v1, criterion by criterion:
+- C2 replayability: v1's pull-back is a generic score chase ("beat your best yield
+  by one crate") and its variation comes only from your own past play. v2 names
+  three concrete new sounds per night (drowned bell, whale's last note, 1912 choir)
+  and a pull-back that literally needs a hundred plays: a logbook of all 100 sounds.
+- C3 originality: v1's ghost-of-last-run is a known device; v2's foghorn operator
+  answering fog sounds is a fresh, concrete twist with no genre label.
+- C4 clarity: both loops are vivid; v2 adds a sensory hook (listen, match the blast)
+  a reader can picture and retell in one sentence.
+- C1/C5: both are four-line original games of small scope; v2 keeps that parity.
