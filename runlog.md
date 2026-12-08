@@ -47,3 +47,26 @@ Line 4: Each run's ghost remembers a different crop rotation, so the field is ne
 - main.ts rewritten fresh in this session (old file deleted unread, never
   copied). Ran twice with node: byte-identical output, exactly 4 lines,
   81 words, 442 characters including the trailing newline — within caps.
+
+## v3 build-ahead (8 Dec 2026, bundle-ready, NOT submitted)
+
+- New pitch, different game from v2: THE LANTERN POST (floating-city
+  lantern postman). Tournament: 12 fresh candidates across 5 angles
+  (transit/routing, repair, gathering, delivery, caretaking); pairwise
+  groups, winners round-robin, final 3-way (LANTERN POST vs SEED VAULT vs
+  NIGHT BUS 47). Winner: LANTERN POST.
+- Why v3 beats v2, criterion by criterion: (1) completeness equal — all
+  four lines present, 4 lines / 89 words / 499 chars. (2) Replayability
+  clear win — FOUR independent changing systems (seeded wind map, daily
+  council delivery law, rival courier AI, cross-run letter-chain mystery)
+  vs v2's three systems all inside one bar night; the draw-back is a
+  persistent mystery + a rival stealing routes, not a shifting taste.
+  (3) Originality win — lantern postman of a floating city, concrete
+  burn-out timer twist; no alien-bar trope. (4) Clarity equal or better —
+  clean one-sentence hook, four-beat 30 seconds with a visible timer (the
+  lantern burns out). (5) Buildability equal — one city, wind currents,
+  one delivery loop.
+- main.ts rewritten fresh in this session (old file deleted unread, never
+  copied or read). Ran twice with node, MAKEFUN_OUTPUT_DIR pointed at two
+  temp dirs: byte-identical output, exactly 4 lines, 89 words, 500 bytes
+  including the trailing newline (499 chars) — within the 1–800 gate.
