@@ -27,3 +27,23 @@ Line 4: Each run's ghost remembers a different crop rotation, so the field is ne
   dirs. Both runs exited cleanly and produced byte-identical entry.txt.
 - Entry: exactly 4 lines, 372 characters including the trailing newline
   (371 without it), 69 words, 372 bytes — within the 1–800 character gate.
+
+## v2 replacement (8 Dec 2026, before the 04:34:53Z round-4 cutoff)
+
+- Standing v1 ranked 1983/3149 in blind round 4, down from 1814/2711 in
+  round 3: the field grew and the pitch slid. Concrete weaknesses vs the
+  judge criteria: replayability names only ONE changing variable (crop
+  rotation) and the draw-back is a generic score chase; the ghost mechanic
+  borrows the racing-game ghost; the hook is muddled.
+- v2 winner from a fresh 20-candidate tournament (5 angles, 5 groups,
+  winners round-robin, punch-up, final 3-way): LAST CALL AT THE COMET BAR.
+- Why v2 beats v1, criterion by criterion: (1) completeness equal — all
+  four lines present. (2) Replayability clear win — THREE independent
+  changing systems (seeded menu, per-order taste shifts, daily banned
+  ingredient) plus a relational draw-back vs one variable + score chase.
+  (3) Originality clear win — alien bar, payment in memories, no borrowed
+  mechanic. (4) Clarity win — clean one-sentence hook, concrete three-beat
+  30 seconds. (5) Buildability equal — single room, one mixing loop.
+- main.ts rewritten fresh in this session (old file deleted unread, never
+  copied). Ran twice with node: byte-identical output, exactly 4 lines,
+  81 words, 442 characters including the trailing newline — within caps.
